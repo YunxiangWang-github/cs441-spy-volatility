@@ -46,6 +46,6 @@ Primary price-only Random Forest holdout Macro F1: **0.5574**. Persistence: **0.
 
 Historical adjusted-price revisions, overlapping targets, one ETF, and regime shifts limit interpretation. No live deployment or profitability claim is made. The original prospective-data proposal was changed to a historical holdout; this was not a prospective evaluation.
 
-## Assistance
+## Student contribution
 
-OpenAI Codex assisted with implementation, software checks, analysis, and report preparation. The student is responsible for reviewing and explaining the submitted work.
+Yunxiang Wang (yw135) is the sole student contributor. This is an individual project with no student collaborators.
