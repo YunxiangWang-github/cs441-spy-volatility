@@ -1,0 +1,48 @@
+{
+  "n": 497,
+  "primary_model": "forest_price_only",
+  "test_class_counts": {
+    "low": 150,
+    "medium": 224,
+    "high": 123
+  },
+  "primary_correct": 278,
+  "primary_errors": 219,
+  "extreme_errors": 33,
+  "primary_macro_f1": 0.557389616933385,
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 441,
+    "primary_block": 20,
+    "sensitivity_blocks": [
+      10,
+      40
+    ],
+    "interpretation": "Paired percentile intervals conditional on fitted models and observed period; approximate under dependence and regime shifts, not an unconditional forecast guarantee."
+  },
+  "primary_ci": {
+    "block_length": 20,
+    "name": "forest_price_only",
+    "macro_f1": 0.557389616933385,
+    "ci_low": 0.4644841873999859,
+    "ci_high": 0.6144255635000027
+  },
+  "primary_comparisons": [
+    {
+      "block_length": 20,
+      "primary": "forest_price_only",
+      "comparator": "persistence",
+      "observed_difference": 0.1010344435575748,
+      "ci_low": 0.020507796233811167,
+      "ci_high": 0.16026376275868662
+    },
+    {
+      "block_length": 20,
+      "primary": "forest_price_only",
+      "comparator": "logistic_price_only",
+      "observed_difference": 0.004405382699150806,
+      "ci_low": -0.03134936415583293,
+      "ci_high": 0.043540613943823366
+    }
+  ]
+}
