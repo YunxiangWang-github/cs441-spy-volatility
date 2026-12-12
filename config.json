@@ -1,0 +1,15 @@
+{
+  "symbol": "SPY",
+  "start": "2005-01-01",
+  "end_exclusive": "2026-01-01",
+  "validation_start": "2019-01-01",
+  "test_start": "2024-01-01",
+  "horizon": 5,
+  "annualization": 252,
+  "seed": 441,
+  "logistic_C": [0.01, 0.1, 1.0, 10.0],
+  "logistic_class_weight": [null, "balanced"],
+  "forest_trees": 300,
+  "forest_depth": [4, 8, null],
+  "forest_min_leaf": [10, 30]
+}
